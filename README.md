@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sunil (NØXMonk) 👋
 
-<!--
-**sunilblinkoninfra-cyber/sunilblinkoninfra-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web3 & Smart Contract Engineer | AI × Cybersecurity**
 
-Here are some ideas to get you started:
+I build security tooling, on-chain forensics systems, and intelligent defense workflows across Web3 and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Projects
+
+- **[PactGuard](https://github.com/sunilblinkoninfra-cyber/pact-guard)** — AI-powered static & Gemini security analyzer for Kadena Pact smart contracts. Combines a typed AST parser, capability-flow rule engine, and LLM explanations to detect vulnerabilities and suggest fixes.
+- **[CryptoTrace](https://github.com/sunilblinkoninfra-cyber/CryptoTrace)** — Hybrid fraud and scam tracing platform with off-chain transaction indexing, graph analysis, and Kadena blockchain anchoring for immutable case records.
+
+---
+
+### 🛠️ Core Stack
+
+`Kadena Pact` · `TypeScript` · `Python` · `Next.js` · `Static Analysis` · `AI Security` · `Blockchain Forensics`
